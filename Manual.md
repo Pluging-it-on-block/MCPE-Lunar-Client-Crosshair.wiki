@@ -1,0 +1,1 @@
+A manual where to learn on how to set the resource pack up.
