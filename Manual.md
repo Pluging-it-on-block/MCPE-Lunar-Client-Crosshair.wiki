@@ -1,1 +1,3 @@
 A manual where to learn on how to set the resource pack up.
+# Setup
+To change the crosshair: import the resource pack to Minecraft: Bedrock Edition by double-clicking the file, go to the settings by clicking simply the "Settings" button. From there, scroll down in the left bar and click on "Global Resources" button when you find it. from there, go to click "MY PACKS" and then click our resource pack, now click on "Activate". From then, click on "ACTIVE" and select the gear icon. From then, change the slider until it is the crosshair you want. From then, click the "x" in the upper right corner. And finally, click the arrow in the top left corner. From then you can play the game with your selected crosshair!
