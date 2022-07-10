@@ -1,1 +1,0 @@
-A manual for the resource pack to know how to set this resource pack up.
